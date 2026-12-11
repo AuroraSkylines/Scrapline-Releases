@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "game": {
+    "version": "0.6.1",
+    "files": [
+      {
+        "path": "Scrapline.exe",
+        "size": 113650752,
+        "sha256": "9a188964d273572526168be9f5a6440295c282b0e08eaa32bf57303d9ba55763",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/main/game/0.6.1/Scrapline.exe.gz",
+        "packed_size": 45374897,
+        "packed_sha256": "154daa22fa2b67e5e38ab3d20a52749141fcdc262e2b8ee3882e4a7913bfd50b"
+      },
+      {
+        "path": "libgodotsteam.windows.template_release.x86_64.dll",
+        "size": 3982336,
+        "sha256": "799e1917061854661ab53c8ef6d297366193ed495088b34f5e32a280fa4ef744",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/main/game/0.6.1/libgodotsteam.windows.template_release.x86_64.dll.gz",
+        "packed_size": 1253932,
+        "packed_sha256": "e7cef353d33837c1c87409e2ea1dae21ad94fc0153ff7060c31ba842f6138e07"
+      },
+      {
+        "path": "steam_api64.dll",
+        "size": 319128,
+        "sha256": "8de54d32508e216c9135b8bf025749243d44e404c1c22a8e5fe35acecabe7a9c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/main/game/0.6.1/steam_api64.dll.gz",
+        "packed_size": 147156,
+        "packed_sha256": "fe9032a856176546534252b83c5ca1172d4ac27dd45a599fa19bcfd3738545e0"
+      },
+      {
+        "path": "steam_appid.txt",
+        "size": 4,
+        "sha256": "66c342932aa7c18f7bf1fa212aa011069fc2e50e0c7e9e4c73fcaa6851854c47",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/main/game/0.6.1/steam_appid.txt.gz",
+        "packed_size": 24,
+        "packed_sha256": "ab3381593d58b786f48ff52f9f1d88b46ef59b65754f4003a8f437b346bbb503"
+      }
+    ]
+  },
+  "patch_notes_url": "https://raw.githubusercontent.com/AuroraSkylines/Scrapline-Releases/main/patch_notes.json"
+}
